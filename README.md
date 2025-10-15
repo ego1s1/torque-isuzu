@@ -34,7 +34,7 @@ Vehicle images expected under `public/images/vehicles/`:
 
 5. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-## Project Structure (cleaned)
+## Project Structure
 
 ```
 torque-isuzu/
