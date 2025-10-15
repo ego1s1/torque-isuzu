@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F5F7FA;
+  color: #0B0D10;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E5E7EB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D71920;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B5151B;
+}
+
+/* Smooth transitions */
+.transition-all {
+  transition: all 0.3s ease;
+}
+
+/* Button variants (centralized) */
+.btn-primary {
+  @apply bg-isuzu-red text-white px-6 py-2 font-medium transition-all hover:bg-isuzu-red-dark;
+}
+
+.btn-secondary {
+  @apply border border-gray-900 text-gray-900 px-6 py-2 font-medium transition-all hover:bg-gray-900 hover:text-white;
+}
+
+/* Global sharp corners */
+* {
+  border-radius: 0 !important;
+}
+
+/* Slanted left boundary for immersive images */
+.clip-slant-left {
+  clip-path: polygon(14% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* Utility for image crossfade (used by hero) */
+.fade-layer {
+  @apply absolute inset-0 object-cover transition-opacity duration-700 ease-in-out;
+}
