@@ -74,8 +74,8 @@ torque-isuzu/
 ```
 
 Notes:
-- Only the root `pages/` directory is used by Next.js. No `src/pages/`.
-- Legacy `components/` at project root was removed; all components live in `src/components/`.
+- The app uses the root `pages/` directory for routing.
+- All UI components reside in `src/components/`.
 
 ## Customization
 
