@@ -1,4 +1,6 @@
 import Head from 'next/head'
+import fs from 'fs'
+import path from 'path'
 import { useState } from 'react'
 import Header from '../src/components/Header'
 import HeroSection from '../src/components/ShowroomSlideshow'
@@ -9,7 +11,7 @@ import CompanyInfo from '../src/components/CompanyInfo'
 import AboutSection from '../src/components/AboutSection'
 import Footer from '../src/components/Footer'
 
-export default function Home() {
+export default function Home({ heroSlides = [], familySlides = [] }) {
   const [activeVehicle, setActiveVehicle] = useState('V-Cross')
 
   return (
@@ -24,15 +26,37 @@ export default function Home() {
       <div className="min-h-screen bg-gray-900">
         <Header />
         <main>
-          <HeroSection />
+          <HeroSection slides={heroSlides} />
           <VehicleTabs activeTab={activeVehicle} onChange={setActiveVehicle} />
           <FeaturedVehicle activeVehicle={activeVehicle} />
-          <CompanyInfo />
+          <CompanyInfo slides={familySlides} />
           <AboutSection />
         </main>
-        <Footer />
+        <Footer onSelectModel={(model) => setActiveVehicle(model)} />
         <FloatingActions />
       </div>
     </>
   )
+}
+
+export async function getStaticProps() {
+  const exts = new Set(['.jpg', '.jpeg', '.png', '.webp'])
+  const heroDir = path.join(process.cwd(), 'public', 'images', 'hero')
+  const familyDir = path.join(process.cwd(), 'public', 'images', 'family')
+
+  const readDirSafe = (dir) => {
+    try {
+      return fs
+        .readdirSync(dir)
+        .filter((f) => exts.has(path.extname(f).toLowerCase()))
+        .map((f) => path.posix.join('/images', path.basename(dir), f))
+    } catch {
+      return []
+    }
+  }
+
+  const heroSlides = readDirSafe(heroDir)
+  const familySlides = readDirSafe(familyDir)
+
+  return { props: { heroSlides, familySlides } }
 }

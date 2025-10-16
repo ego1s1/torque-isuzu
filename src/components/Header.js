@@ -22,7 +22,7 @@ export default function Header() {
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden md:flex items-center space-x-6 lg:space-x-8">
             <button 
               onClick={() => scrollToSection('home')}
               className="text-isuzu-red hover:text-isuzu-red-bright transition-colors"
@@ -53,7 +53,7 @@ export default function Header() {
             >
               Contact Us
             </button>
-            <button className="btn-primary">
+            <button className="btn-primary interactive">
               GET A QUOTE
             </button>
           </nav>
@@ -61,7 +61,7 @@ export default function Header() {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden text-gray-900 focus:outline-none"
+            className="md:hidden text-gray-900 focus:outline-none interactive"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />

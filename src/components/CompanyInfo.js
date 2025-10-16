@@ -1,4 +1,7 @@
-export default function CompanyInfo() {
+import { useState, useEffect } from 'react'
+import Image from 'next/image'
+
+export default function CompanyInfo({ slides = [] }) {
   return (
     <section className="bg-white py-16 md:py-24">
       <div className="container mx-auto px-4">
@@ -36,23 +39,46 @@ export default function CompanyInfo() {
             </button>
           </div>
 
-          {/* Right Content - Company Image */}
-          <div className="relative">
-            <div className="bg-gray-100 h-96 flex items-center justify-center">
-              <div className="text-center text-gray-500">
-                <div className="w-24 h-24 mx-auto mb-4 bg-gray-300 flex items-center justify-center">
-                  <svg className="w-12 h-12" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
-                  </svg>
-                </div>
-                <p className="text-sm">Team/Facility Image</p>
-                <p className="text-xs text-gray-400">Replace with company photo</p>
-              </div>
-            </div>
+          <div className="relative h-96 bg-gray-100 overflow-hidden">
+            <FamilySlideshow slides={slides} />
           </div>
         </div>
       </div>
     </section>
+  )
+}
+
+function FamilySlideshow({ slides = [] }) {
+  const hasSlides = slides && slides.length > 0
+  const [idx, setIdx] = useState(0)
+  useEffect(() => {
+    if (!hasSlides) return
+    const id = setInterval(() => setIdx((p) => (p + 1) % slides.length), 5000)
+    return () => clearInterval(id)
+  }, [hasSlides, slides])
+  const prev = () => hasSlides && setIdx((p) => (p - 1 + slides.length) % slides.length)
+  const next = () => hasSlides && setIdx((p) => (p + 1) % slides.length)
+
+  return (
+    <div className="absolute inset-0">
+      {hasSlides ? (
+        slides.map((src, i) => (
+          <Image key={src} src={src} alt="Family" fill className={`object-cover transition-opacity duration-500 ${i === idx ? 'opacity-100' : 'opacity-0'}`} priority={i===idx} />
+        ))
+      ) : (
+        <div className="w-full h-full flex items-center justify-center text-gray-400">Add images to /public/images/family</div>
+      )}
+      <div className="absolute inset-y-0 left-0 flex items-center px-2">
+        <button aria-label="Previous" onClick={prev} className="bg-black/40 hover:bg-black/60 text-white w-8 h-8 grid place-items-center">
+          <svg className="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path fillRule="evenodd" d="M12.707 15.707a1 1 0 01-1.414 0l-5-5a1 1 0 010-1.414l5-5a1 1 0 111.414 1.414L8.414 10l4.293 4.293a1 1 0 010 1.414z" clipRule="evenodd"/></svg>
+        </button>
+      </div>
+      <div className="absolute inset-y-0 right-0 flex items-center px-2">
+        <button aria-label="Next" onClick={next} className="bg-black/40 hover:bg-black/60 text-white w-8 h-8 grid place-items-center">
+          <svg className="w-4 h-4" viewBox="0 0 20 20" fill="currentColor"><path fillRule="evenodd" d="M7.293 4.293a1 1 0 011.414 0l5 5a1 1 0 010 1.414l-5 5a1 1 0 11-1.414-1.414L11.586 10 7.293 5.707a1 1 0 010-1.414z" clipRule="evenodd"/></svg>
+        </button>
+      </div>
+    </div>
   )
 }
 

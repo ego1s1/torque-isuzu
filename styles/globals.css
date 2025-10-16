@@ -12,6 +12,8 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+  scrollbar-gutter: stable both-edges;
 }
 
 body {
@@ -44,11 +46,11 @@ body {
 
 /* Button variants (centralized) */
 .btn-primary {
-  @apply bg-isuzu-red text-white px-6 py-2 font-medium transition-all hover:bg-isuzu-red-dark;
+  @apply bg-isuzu-red text-white px-6 py-2 font-medium transition-all hover:bg-isuzu-red-dark hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-isuzu-red;
 }
 
 .btn-secondary {
-  @apply border border-gray-900 text-gray-900 px-6 py-2 font-medium transition-all hover:bg-gray-900 hover:text-white;
+  @apply border border-gray-900 text-gray-900 px-6 py-2 font-medium transition-all hover:bg-gray-900 hover:text-white hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-isuzu-red;
 }
 
 /* Global sharp corners */
@@ -64,4 +66,18 @@ body {
 /* Utility for image crossfade (used by hero) */
 .fade-layer {
   @apply absolute inset-0 object-cover transition-opacity duration-700 ease-in-out;
+}
+
+/* Subtle interactions */
+.interactive {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+@media (hover:hover) {
+  .interactive:hover { transform: translateY(-2px); }
+}
+.interactive:active { transform: translateY(0); }
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }

@@ -3,6 +3,11 @@
 Vehicle images expected under `public/images/vehicles/`:
 `v-cross.jpg`, `hi-lander.jpg`, `mu-x.jpg`, `d-max.jpg`, `s-cab.jpg`, `s-cab-z.jpg`.
 
+Slideshows are dynamic:
+- Hero slideshow reads all images from `public/images/hero/`.
+- Family section slideshow reads all images from `public/images/family/`.
+Supported formats: `.jpg`, `.jpeg`, `.png`, `.webp`.
+
 ## Getting Started
 
 ### Prerequisites
@@ -82,7 +87,7 @@ Notes:
 ### Placeholders and where to change things
 
 - Hero slideshow sources: `src/components/ShowroomSlideshow.js`
-  - Edit the `slides` array to add/remove hero images.
+  - Images auto-detected from `public/images/hero/`.
 - Vehicle showcase data: `src/components/FeaturedVehicle.js`
   - Update the `vehicleData` map for titles, copy, and image paths.
 - Side buttons (Test Drive / Download): `src/components/FloatingActions.js`
@@ -91,6 +96,9 @@ Notes:
   - Primary: `isuzu-red`, hover: `isuzu-red-dark`, etc.
 - Shared styles/utilities: `styles/globals.css`
   - Button variants (`.btn-primary`, `.btn-secondary`), slanted clip (`.clip-slant-left`), fade helper (`.fade-layer`).
+  
+- Family slideshow: `src/components/CompanyInfo.js`
+  - Images auto-detected from `public/images/family/`.
 
 ### Colors
 
