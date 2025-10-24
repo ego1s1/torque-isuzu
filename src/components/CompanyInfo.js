@@ -9,28 +9,25 @@ export default function CompanyInfo({ slides = [] }) {
           {/* Left Content */}
           <div className="text-gray-900 space-y-6">
             <h2 className="text-3xl md:text-4xl font-light text-gray-900">
-              THE TORQUE ISUZU FAMILY
+              THE INDEX ISUZU FAMILY
             </h2>
 
             <div className="space-y-4 text-gray-700 leading-relaxed">
               <p>
-                With every delivery, we provide top-notch and timely services to all our 
-                customers. We are available 24/7 for all your queries with prompt and clear 
-                response so that there is an establishment of efficient communication and 
-                transparency.
+               Experience the best with Index Isuzu! As one of Isuzu's biggest dealerships, 
+               we welcome you to our family.
+
               </p>
 
               <p>
-                All our services are provided by expert mechanics and technicians who are 
-                experienced in the field and dedicated to offer their best to their customers. 
-                We are equipped with premium quality, state-of-the-art facilities to provide 
-                the best driving and ownership experience to our customers.
+              We ensure top-notch and timely service every time. 
+              Our services are delivered by expert mechanics and technicians utilizing premium, 
+              state-of-the-art facilities for your ultimate ownership experience.
               </p>
 
               <p>
-                As an Isuzu owner, you are heartily welcome to the Torque Isuzu Family, one 
-                of Isuzu's biggest dealership! With us, you are bound to experience the 
-                best of Isuzu.
+              We're here for you 24/7. Expect prompt, clear, and 
+              transparent communication on all your queries.
               </p>
             </div>
 
