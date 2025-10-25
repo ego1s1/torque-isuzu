@@ -1,7 +1,7 @@
 {
-  "name": "torque-isuzu-nextjs",
+  "name": "index-isuzu-nextjs",
   "version": "1.0.0",
-  "description": "Torque ISUZU single-page website built with Next.js",
+  "description": "Index Isuzu single-page website built with Next.js",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

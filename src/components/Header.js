@@ -18,7 +18,7 @@ export default function Header() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex items-center">
-            <Image src="/images/header.png" alt="Torque Isuzu" width={160} height={40} priority />
+            <Image src="/images/header.png" alt="Index Isuzu" width={160} height={40} priority />
           </div>
 
           {/* Desktop Navigation */}
@@ -33,7 +33,7 @@ export default function Header() {
               onClick={() => scrollToSection('about')}
               className="text-isuzu-red hover:text-isuzu-red-bright transition-colors"
             >
-              About Torque
+              About Index
             </button>
             <button 
               onClick={() => scrollToSection('products')}
@@ -83,7 +83,7 @@ export default function Header() {
                 onClick={() => scrollToSection('about')}
                 className="text-isuzu-red hover:text-isuzu-red-bright transition-colors text-left"
               >
-                About Torque
+                About Index
               </button>
               <button 
                 onClick={() => scrollToSection('products')}

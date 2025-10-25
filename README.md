@@ -1,4 +1,4 @@
-# Torque ISUZU (Next.js)
+# Index Isuzu (Next.js)
 
 Vehicle images expected under `public/images/vehicles/`:
 `v-cross.jpg`, `hi-lander.jpg`, `mu-x.jpg`, `d-max.jpg`, `s-cab.jpg`, `s-cab-z.jpg`.
@@ -20,7 +20,7 @@ Supported formats: `.jpg`, `.jpeg`, `.png`, `.webp`.
 1. Extract the project files
 2. Navigate to the project directory:
    ```bash
-   cd torque-isuzu
+   cd index-isuzu
    ```
 
 3. Install dependencies:
@@ -42,7 +42,7 @@ Supported formats: `.jpg`, `.jpeg`, `.png`, `.webp`.
 ## Project Structure
 
 ```
-torque-isuzu/
+index-isuzu/
 ├── src/
 │   └── components/               # All React UI components
 │       ├── Header.js             # Top navigation
@@ -50,7 +50,7 @@ torque-isuzu/
 │       ├── FloatingActions.js    # Persistent side buttons
 │       ├── VehicleTabs.js        # Vehicle tabs
 │       ├── FeaturedVehicle.js    # Vehicle showcase (slanted/full-bleed)
-│       ├── CompanyInfo.js        # Torque Isuzu family section
+│       ├── CompanyInfo.js        # Index Isuzu family section
 │       └── AboutSection.js       # About, Sales, Service cards
 ├── pages/
 │   ├── index.js                  # Main page (imports from src/components)

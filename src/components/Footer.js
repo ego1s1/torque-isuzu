@@ -17,11 +17,11 @@ export default function Footer({ onSelectModel }) {
     <footer id="contact" className="bg-black text-white py-16">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8">
-          {/* Torque Isuzu */}
+          {/* Index Isuzu */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-isuzu-red">Torque Isuzu</h3>
+            <h3 className="text-lg font-semibold mb-4 text-isuzu-red">Index Isuzu</h3>
             <ul className="space-y-2 text-gray-300">
-              <li><button onClick={scrollToTop} className="hover:text-white transition-colors">About Torque</button></li>
+              <li><button onClick={scrollToTop} className="hover:text-white transition-colors">About Index</button></li>
               <li><button onClick={() => document.getElementById('contact')?.scrollIntoView({behavior: 'smooth'})} className="hover:text-white transition-colors">Contact Us</button></li>
               <li><a href="#" className="hover:text-white transition-colors">Career</a></li>
               <li><a href="#" className="hover:text-white transition-colors">Terms & Conditions</a></li>
@@ -67,8 +67,8 @@ export default function Footer({ onSelectModel }) {
                     <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
                     <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
                   </svg>
-                  <a href="mailto:sanjay.panwar@torqueisuzu.in" className="hover:text-white transition-colors">
-                    sanjay.panwar@torqueisuzu.in
+                  <a href="mailto:sanjay.panwar@indexisuzu.in" className="hover:text-white transition-colors">
+                    sanjay.panwar@indexisuzu.in
                   </a>
                 </p>
               </div>
@@ -85,12 +85,12 @@ export default function Footer({ onSelectModel }) {
             </div>
 
             <div className="flex gap-4 mt-6">
-              <a href="https://www.facebook.com/torqueisuzu" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
+              <a href="https://www.facebook.com/indexisuzu" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M22 12.07C22 6.48 17.52 2 11.93 2 6.34 2 1.86 6.48 1.86 12.07c0 4.99 3.65 9.13 8.43 9.93v-7.02H7.9v-2.91h2.39V9.41c0-2.36 1.4-3.66 3.55-3.66 1.03 0 2.12.18 2.12.18v2.33h-1.2c-1.18 0-1.55.73-1.55 1.48v1.78h2.64l-.42 2.91h-2.22V22c4.78-.8 8.43-4.94 8.43-9.93z"/>
                 </svg>
               </a>
-              <a href="https://www.instagram.com/torqueisuzu/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
+              <a href="https://www.instagram.com/indexisuzu/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors">
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3H7zm5 3a5 5 0 110 10 5 5 0 010-10zm0 2.2a2.8 2.8 0 100 5.6 2.8 2.8 0 000-5.6zM18 6.5a1 1 0 110 2 1 1 0 010-2z"/>
                 </svg>
@@ -101,7 +101,7 @@ export default function Footer({ onSelectModel }) {
 
         <div className="border-t border-gray-800 mt-12 pt-8 text-center">
           <p className="text-gray-400 text-sm">
-            COPYRIGHT © 2021 Torque Commercial Vehicles Pvt. Ltd. All Rights Reserved.
+            COPYRIGHT © 2021 Index Commercial Vehicles Pvt. Ltd. All Rights Reserved.
           </p>
         </div>
       </div>

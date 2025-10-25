@@ -3,15 +3,15 @@ export default function AboutSection() {
     <section id="about" className="bg-gray-100 py-16 md:py-24">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-3 gap-8">
-          {/* About TORQUE ISUZU */}
+          {/* About INDEX ISUZU */}
           <div className="bg-white border border-gray-200 overflow-hidden shadow">
             <div className="h-48 bg-gray-100 flex items-center justify-center">
-              <img src="/images/about/about.jpg" alt="About Torque Isuzu" className="h-full w-full object-cover" />
+              <img src="/images/about/about.jpg" alt="About Index Isuzu" className="h-full w-full object-cover" />
             </div>
             <div className="p-6 text-gray-900">
-              <h3 className="text-xl font-semibold mb-4">About TORQUE ISUZU</h3>
+              <h3 className="text-xl font-semibold mb-4">About INDEX ISUZU</h3>
               <p className="text-gray-700 text-sm leading-relaxed mb-6">
-                Torque Isuzu is dedicated to serve global expertise with an Indian focus. 
+                Index Isuzu is dedicated to serve global expertise with an Indian focus. 
                 Our collaborative endeavour is to provide the best quality products and 
                 services available and to ensure our customers peace of mind. Our sales 
                 team are always on toes to provide best of our services to our valued customers.
