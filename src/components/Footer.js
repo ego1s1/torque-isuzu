@@ -17,20 +17,20 @@ export default function Footer({ onSelectModel }) {
     <footer id="contact" className="bg-black text-white py-16">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8">
-          {/* Index Isuzu */}
+          {/* Company Info */}
           <div>
             <h3 className="text-lg font-semibold mb-4 text-isuzu-red">Index Isuzu</h3>
             <ul className="space-y-2 text-gray-300">
-              <li><button onClick={scrollToTop} className="hover:text-white transition-colors">About Index</button></li>
-              <li><button onClick={() => document.getElementById('contact')?.scrollIntoView({behavior: 'smooth'})} className="hover:text-white transition-colors">Contact Us</button></li>
+              <li><button onClick={() => scrollToId('about')} className="hover:text-white transition-colors">About Us</button></li>
+              <li><button onClick={() => scrollToId('services')} className="hover:text-white transition-colors">Our Services</button></li>
               <li><a href="#" className="hover:text-white transition-colors">Career</a></li>
               <li><a href="#" className="hover:text-white transition-colors">Terms & Conditions</a></li>
             </ul>
           </div>
 
-          {/* Models */}
+          {/* Vehicle Models */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-isuzu-red">Models</h3>
+            <h3 className="text-lg font-semibold mb-4 text-isuzu-red">Our Vehicles</h3>
             <ul className="space-y-2 text-gray-300">
               <li><button onClick={() => goToModel('V-Cross')} className="hover:text-white transition-colors">V-Cross</button></li>
               <li><button onClick={() => goToModel('Hi-Lander')} className="hover:text-white transition-colors">Hi-Lander</button></li>
@@ -40,18 +40,20 @@ export default function Footer({ onSelectModel }) {
             </ul>
           </div>
 
-          {/* Services */}
+          {/* Quick Actions */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-isuzu-red">Services</h3>
+            <h3 className="text-lg font-semibold mb-4 text-isuzu-red">Quick Actions</h3>
             <ul className="space-y-2 text-gray-300">
-              <li><a href="#" className="hover:text-white transition-colors">Test Drive Booking</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Service Booking</a></li>
+              <li><a href="tel:9004033349" className="hover:text-white transition-colors">Test Drive Booking</a></li>
+              <li><button onClick={() => scrollToId('services')} className="hover:text-white transition-colors">Service Booking</button></li>
+              <li><a href="mailto:Venkatesh@indexisuzu.in" className="hover:text-white transition-colors">Send Email</a></li>
+              <li><a href="tel:9004033349" className="hover:text-white transition-colors">Call Now</a></li>
             </ul>
           </div>
 
-          {/* Contact */}
+          {/* Contact Info */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-isuzu-red">Contact</h3>
+            <h3 className="text-lg font-semibold mb-4 text-isuzu-red">Contact Info</h3>
             <div className="space-y-3 text-gray-300 text-sm">
               <div>
                 <p className="flex items-start gap-2">
@@ -101,7 +103,7 @@ export default function Footer({ onSelectModel }) {
 
         <div className="border-t border-gray-800 mt-12 pt-8 text-center">
           <p className="text-gray-400 text-sm">
-            COPYRIGHT © 2021 Index Commercial Vehicles Pvt. Ltd. All Rights Reserved.
+            COPYRIGHT © 2025 Index Commercial Vehicles Pvt. Ltd. All Rights Reserved.
           </p>
         </div>
       </div>

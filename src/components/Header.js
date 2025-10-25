@@ -18,7 +18,9 @@ export default function Header() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex items-center">
-            <Image src="/images/header.png" alt="Index Isuzu" width={160} height={40} priority />
+            <div className="hover:drop-shadow-[0_0_8px_rgba(215,25,32,0.3)] transition-all duration-300 cursor-pointer">
+              <Image src="/images/header.png" alt="Index Isuzu" width={160} height={40} priority />
+            </div>
           </div>
 
           {/* Desktop Navigation */}
