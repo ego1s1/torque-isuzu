@@ -10,6 +10,8 @@ import FeaturedVehicle from '../src/components/FeaturedVehicle'
 import CompanyInfo from '../src/components/CompanyInfo'
 import AboutSection from '../src/components/AboutSection'
 import Footer from '../src/components/Footer'
+import dynamic from 'next/dynamic'
+const ContactSection = dynamic(() => import('../src/components/ContactSection'), { ssr: false })
 
 export default function Home({ heroSlides = [], familySlides = [] }) {
   const [activeVehicle, setActiveVehicle] = useState('V-Cross')
@@ -41,6 +43,7 @@ export default function Home({ heroSlides = [], familySlides = [] }) {
           <FeaturedVehicle activeVehicle={activeVehicle} />
           <CompanyInfo slides={familySlides} />
           <AboutSection />
+          <ContactSection />
         </main>
         <Footer onSelectModel={(model) => setActiveVehicle(model)} />
         <FloatingActions />

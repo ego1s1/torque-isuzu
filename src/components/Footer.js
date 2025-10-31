@@ -14,7 +14,7 @@ export default function Footer({ onSelectModel }) {
   }
 
   return (
-    <footer id="contact" className="bg-black text-white py-16">
+    <footer id="footer" className="bg-black text-white py-16">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8">
           {/* Company Info */}
@@ -60,7 +60,9 @@ export default function Footer({ onSelectModel }) {
                   <svg className="w-4 h-4 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clipRule="evenodd"/>
                   </svg>
-                  <span>SH-8/9 Bldg 4-A, Avirahi Homes, Link Road, Near Sardar Vallabh Bhai Patel Poly Tech, Borivali West, Mumbai, Mumbai Suburban, Maharashtra, 400103</span>
+                  <a href="https://maps.app.goo.gl/YPwzAkSr3Nk1R8XR9" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                    SH-8/9 Bldg 4-A, Avirahi Homes, Link Road, Near Sardar Vallabh Bhai Patel Poly Tech, Borivali West, Mumbai, Mumbai Suburban, Maharashtra, 400103
+                  </a>
                 </p>
               </div>
               <div>
