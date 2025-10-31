@@ -10,10 +10,10 @@ export default function VehicleTabs({ activeTab, onChange }) {
             <button
               key={vehicle}
               onClick={() => onChange(vehicle)}
-              className={`px-3 md:px-6 lg:px-8 py-2.5 md:py-3 text-sm md:text-base font-medium transition-all interactive ${
+              className={`px-3 md:px-6 lg:px-8 py-2.5 md:py-3 text-sm md:text-base font-medium transition-all duration-300 ease-in-out transform hover:scale-105 ${
                 activeTab === vehicle
-                  ? 'bg-white text-isuzu-red shadow-lg'
-                  : 'text-white hover:bg-isuzu-red-dark'
+                  ? 'bg-white text-isuzu-red shadow-lg scale-105'
+                  : 'text-white hover:bg-isuzu-red-dark hover:shadow-md'
               }`}
             >
               {vehicle}

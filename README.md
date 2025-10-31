@@ -112,6 +112,42 @@ Key palette in `tailwind.config.js`:
 
 Update the content in each component file to match your specific requirements.
 
+## Contact Form → Google Sheets
+
+1) Create a Google Sheets webhook with Google Apps Script
+
+- Create a new Google Apps Script project
+- Add a doPost handler that appends JSON fields to a sheet
+- Deploy as Web App with access set to Anyone
+- Copy the deployment URL
+
+Example Apps Script:
+
+```javascript
+function doPost(e) {
+  const body = JSON.parse(e.postData.contents);
+  const ss = SpreadsheetApp.openById('YOUR_SHEET_ID');
+  const sheet = ss.getSheetByName('Sheet1');
+  sheet.appendRow([new Date(), body.name, body.email, body.phone, body.message]);
+  return ContentService.createTextOutput(JSON.stringify({ ok: true })).setMimeType(ContentService.MimeType.JSON);
+}
+```
+
+2) Configure environment variable
+
+- Create a `.env.local` in project root
+- Add `GOOGLE_SHEETS_WEBHOOK_URL="https://script.google.com/macros/s/XXXX/exec"`
+
+3) Run locally
+
+`npm run dev`
+
+Spam protections included
+
+- Honeypot field
+- Minimum time to submit
+- Basic IP rate limiting in API
+
 ## Deployment
 
 ### Build for Production
